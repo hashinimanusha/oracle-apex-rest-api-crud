@@ -1,0 +1,96 @@
+{
+  "info": {
+    "_postman_id": "b057c3b5-b4f0-4af9-83a3-a7fdd80cdb0e",
+    "name": "Oracle APEX REST API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60474264",
+    "_collection_link": "https://go.postman.co/collection/60474264-b057c3b5-b4f0-4af9-83a3-a7fdd80cdb0e?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "https://oracleapex.com/ords/fitzone1/members/details",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"member_id\": 9991,\r\n    \"nic\": \"987654321V\",\r\n    \"email\": \"hashini@gmail.com\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://oracleapex.com/ords/fitzone1/members/details",
+          "protocol": "https",
+          "host": [
+            "oracleapex",
+            "com"
+          ],
+          "path": [
+            "ords",
+            "fitzone1",
+            "members",
+            "details"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://oracleapex.com/ords/fitzone1/members/details/9991",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://oracleapex.com/ords/fitzone1/members/details/9991",
+          "protocol": "https",
+          "host": [
+            "oracleapex",
+            "com"
+          ],
+          "path": [
+            "ords",
+            "fitzone1",
+            "members",
+            "details",
+            "9991"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://oracleapex.com/ords/fitzone1/members/details",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Hashini\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://oracleapex.com/ords/fitzone1/members/details",
+          "protocol": "https",
+          "host": [
+            "oracleapex",
+            "com"
+          ],
+          "path": [
+            "ords",
+            "fitzone1",
+            "members",
+            "details"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
